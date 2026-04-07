@@ -56,6 +56,8 @@ function App() {
         </div>
         <div className="space-x-6 text-sm font-semibold text-slate-600 hidden md:block">
           <a href="#features" className="hover:text-indigo-600 transition-colors">Features</a>
+         <a href="#features" className="hover:text-indigo-600 transition-colors">Produt</a>
+
           <a href="#pipeline" className="hover:text-indigo-600 transition-colors">Pipeline</a>
           <button className="bg-indigo-50 text-indigo-700 px-4 py-2 rounded-lg hover:bg-indigo-100 transition-colors ml-2">
             Login
