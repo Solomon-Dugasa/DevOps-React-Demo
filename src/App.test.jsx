@@ -8,9 +8,9 @@ describe('App Component', () => {
     expect(headingText).toBeInTheDocument();
   });
 
-  it('renders the Get Started button', () => {
+  it('renders the Deploy Project Now button', () => {
     render(<App />);
-    const getStartedButton = screen.getByRole('button', { name: /get started/i });
+    const getStartedButton = screen.getByRole('button', { name: /deploy project now/i });
     expect(getStartedButton).toBeInTheDocument();
   });
 
